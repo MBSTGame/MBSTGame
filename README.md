@@ -1,16 +1,21 @@
-## Hi there 👋
+## Bio
+<img width="2098" height="749" alt="banner" src="https://github.com/user-attachments/assets/20e4bd53-314d-4ca7-98ed-be569dffc46b" />
+I'm MBSTGame, an average(?) freshman in GDUT.  
 
-<!--
-**MBSTGame/MBSTGame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My major is computer science. I like learning algorithms and computer skills.
 
-Here are some ideas to get you started:
+I also love to learn languages (not computer languages), I speak **Mandarin(普通话) and English**. I plan to learn **Spanish** in the future.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I sometimes produce translations on Pixiv, you check them [here](https://www.pixiv.net/users/82688833). Feel to give me feedback if you find any translation issues!
+
+## Social Media/Contact
+- Contact me via email: MBSTGame1@outlook.com
+- Contact me via Discord: MBSTGame
+- My blog: 8.138.17.208 (Under construction)
+- My Pixiv: MBSTGame
+
+## Game Account
+
+Arknights: UID
+
+Wuthering Waves: UID
