@@ -10,9 +10,10 @@ I sometimes produce translations on Pixiv, you check them [here](https://www.pix
 
 ## Social Media/Contact
 - Contact me via email: MBSTGame1@outlook.com
-- Contact me via Discord: MBSTGame
+- Contact me via Discord: [MBSTGame](https://discord.com/users/724078802657083393)
+- Contact me via Telegram: [MBSTGame](https://t.me/MBSTGame)
 - My blog: 8.138.17.208 (Under construction)
-- My Pixiv: MBSTGame
+- My Pixiv: [MBSTGame](https://www.pixiv.net/users/82688833)
 
 ## Game Account
 
